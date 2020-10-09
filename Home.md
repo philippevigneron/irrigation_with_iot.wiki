@@ -1,9 +1,9 @@
 There are many ways to water your garden or field.  Here is one way.
 The main objective of this project is to learn Azure IOT and other services.
 
-High level objective: automatically turn a drip system on when soil moisture reaches a certain level.
+**High level objective:** automatically turn a drip system on when soil moisture reaches a certain level.
 
-Moving parts:
+**Moving parts:**
 * Mechanics of irrigation system
 * Electro mechanics of water valve, its actuator, and soil moisture sensor
 * Computer hosting IOT agent
@@ -12,11 +12,11 @@ Moving parts:
 
 As we will see below, this is a lot of moving parts and failure modes!  So we will take it step-by-step.
 
-Design principles:
+**Design principles:**
 * Leverage cloud as much as possible, keep logic away from the edge
 * Use the edge to collect telemetry and act on mechanical parts
 
-Multi phases approach: (always keep in mind that the main goal of the project is to water a garden!)
+**Multi phases approach:** (always keep in mind that the main goal of the project is to water a garden!)
 * Get the mechanics working without electronics
 * Turn on the water electrically with a solenoid valve
 * Turn the valve on using a computer and actuator (RaspberryPi and relay)
