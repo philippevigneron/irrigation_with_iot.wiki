@@ -16,6 +16,11 @@ As we will see below, this is a lot of moving parts and failure modes!  So we wi
 * Leverage cloud as much as possible, keep logic away from the edge
 * Use the edge to collect telemetry and act on mechanical parts
 
+The diagram below highlights the various Azure services leveraged to enable automated regulation.
+
+[[/Azure_architecture.png]]
+
+
 [[/IoT_architecture.png]]
 
 **Multi phases approach:** (always keep in mind that the main goal of the project is to water a garden!)
